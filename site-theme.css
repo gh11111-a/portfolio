@@ -82,3 +82,10 @@ body>footer{display:flex;align-items:center;justify-content:space-between;gap:16
 #copy-status{max-width:1080px;margin-inline:auto}
 @media(max-width:850px){.videos{grid-template-columns:repeat(2,minmax(0,1fr))}.about-layout{grid-template-columns:1.3fr 1fr}}
 @media(max-width:600px){body>nav{flex-wrap:wrap;gap:10px;padding-block:12px}.videos,#works-tvc .videos,#works-feed .videos,#works-product .videos,.about-layout,.about-roles,.about-more,.contact-grid{grid-template-columns:1fr}.about-portrait{max-height:420px}}
+
+/* Restore the readable portfolio scale. */
+#works{font-size:18px}
+#works .videos h4{font-size:22px;line-height:1.45}
+#works .project-detail{font-size:18px}
+#works .design-card-tag{font-size:15px}
+#works .design-card p{font-size:17px}
