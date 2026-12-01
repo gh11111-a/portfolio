@@ -1,0 +1,38 @@
+
+/* Keep project videos proportionate and centered within the content column. */
+.wrap .videos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+  align-items: start;
+}
+.wrap .videos > article {
+  min-width: 0;
+}
+.wrap .videos > article:only-child {
+  grid-column: 1 / -1;
+  width: min(100%, 960px, 124vh);
+  margin-inline: auto;
+}
+.wrap .videos video,
+.wrap .player {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: 70vh;
+  object-fit: contain;
+  background: #000;
+  border-radius: 6px;
+}
+.wrap .player {
+  width: min(100%, 960px, 124vh);
+  margin-inline: auto;
+}
+.wrap .videos h3 {
+  margin: 12px 0 0;
+}
+@media (max-width: 700px) {
+  .wrap .videos {
+    grid-template-columns: 1fr;
+  }
+}
