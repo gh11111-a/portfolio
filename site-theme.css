@@ -24,7 +24,7 @@ td,th{border-color:#a9bdbd!important}
 
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:86px}
-body{margin:0;font:16px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+body{margin:0;font:18px/1.7 system-ui,"Microsoft YaHei",sans-serif}
 a{color:inherit}
 body>nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 5%;border-bottom:1px solid #b7c9c9;backdrop-filter:blur(12px)}
 nav a{text-decoration:none}
@@ -90,3 +90,15 @@ body>footer{display:flex;align-items:center;justify-content:space-between;gap:16
 #works .project-detail{font-size:18px}
 #works .design-card-tag{font-size:15px}
 #works .design-card p{font-size:17px}
+
+/* Readable text sizes for the portfolio and project pages. */
+body > nav .main-nav-links a,body > nav > a:not(.logo):not(.brand){font-size:20px}
+nav .logo,nav .brand{font-size:26px}
+#works{font-size:20px}
+#works .filter-row button{font-size:19px;padding:10px 19px}
+#works .videos h4{font-size:23px}
+#works .project-detail{font-size:19px}
+#works .design-card-tag{font-size:16px}
+#works .design-card p{font-size:18px}
+.page-content,.wrap,.document-content{font-size:18px}
+.grid figcaption,.gallery figcaption{font-size:16px}
