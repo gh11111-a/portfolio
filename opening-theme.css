@@ -62,3 +62,17 @@ body.home .top .main-nav-links a {
   border-color: #9ebbc0;
   color: var(--opening-teal);
 }
+
+body > nav .main-nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.1vw, 42px);
+}
+body > nav .main-nav-links a {
+  color: var(--opening-teal);
+  font: 16px system-ui, "Microsoft YaHei", sans-serif;
+}
+body > nav .main-nav-links a + a {
+  border-left: 1px solid #cabfb1;
+  padding-left: clamp(16px, 2.1vw, 42px);
+}
