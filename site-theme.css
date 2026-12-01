@@ -75,8 +75,10 @@ body>footer{display:flex;align-items:center;justify-content:space-between;gap:16
 .about-roles h3{margin-bottom:8px}
 .about-roles p,.about-more p{margin-top:0}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:1080px;margin:28px auto 0}
-.contact-options{display:grid;gap:24px;align-content:start}
+.contact-options{display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:24px}
 .contact-grid .card{padding:24px;border:1px solid #b8cecf;border-radius:16px}
+.contact-options .card{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:0}
+.contact-options .card br{display:none}
 .contact-grid h2{margin:0 0 8px}
 .contact-grid .qr{display:block;width:100%;height:auto;border-radius:10px;background:white}
 .contact-grid .action{font:inherit;border:1px solid;border-radius:6px;background:transparent;padding:9px 16px;margin-top:15px;cursor:pointer}
