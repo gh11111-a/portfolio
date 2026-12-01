@@ -48,7 +48,7 @@ body>footer{display:flex;align-items:center;justify-content:space-between;gap:16
 .filter-row button:hover{border-color:#315d6b}
 [hidden]{display:none!important}
 .videos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-#works-tvc .videos,#works-feed .videos,#works-product .videos{grid-template-columns:repeat(2,minmax(0,1fr))}
+#works-tvc .videos,#works-product .videos{grid-template-columns:repeat(2,minmax(0,1fr))}
 .work-cover,.design-card-cover>img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .videos h4{margin:14px 0 22px;font-size:18px}
 .design-card{min-width:0;padding:12px;background:#fffaf3;border:1px solid #d4dfdc;border-radius:16px;box-shadow:0 8px 24px #627b7b0d;transition:border-color .2s,box-shadow .2s}
