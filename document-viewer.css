@@ -1,0 +1,14 @@
+
+.document-overlay{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:clamp(12px,4vw,48px);border:0;background:transparent;color:#302a26;overflow:hidden}
+.document-overlay::backdrop{background:rgba(21,36,40,.7)}
+.document-overlay[open]{display:flex;align-items:center;justify-content:center}
+.document-panel{width:min(1040px,100%);height:min(90vh,100%);background:#fffaf3;border:1px solid #b8cecf;border-radius:12px;box-shadow:0 18px 80px #0005;overflow:hidden;display:flex;flex-direction:column}
+.document-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 24px;border-bottom:1px solid #d4dfdc}
+.document-header h2{font-size:18px;line-height:1.4;margin:0;overflow-wrap:anywhere}
+.document-close{flex:none;border:1px solid #7698a0;background:#fffaf3;color:#315d6b;border-radius:50%;width:42px;height:42px;font:24px/1 system-ui;cursor:pointer}
+.document-close:focus-visible{outline:3px solid #7aa8b2}
+.document-content{overflow:auto;overscroll-behavior:contain;padding:clamp(20px,4vw,45px);line-height:1.9;overflow-wrap:anywhere}
+.document-content p{margin:0 0 1em}
+.document-content pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+.document-content table{border-collapse:collapse;display:block;overflow-x:auto}
+.document-content td,.document-content th{border:1px solid #a9bdbd;padding:8px;vertical-align:top}
