@@ -104,3 +104,25 @@ nav .logo,nav .brand{font-size:26px}
 #works .design-card p{font-size:18px}
 .page-content,.wrap,.document-content{font-size:18px}
 .grid figcaption,.gallery figcaption{font-size:16px}
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: 116px; }
+  body > nav { gap: 4px 18px; flex-wrap: wrap; padding: 10px 5%; }
+  body > nav .main-nav-links { gap: 4px 16px; }
+  body > nav .main-nav-links a, body > nav > a:not(.logo):not(.brand) { display: flex; align-items: center; min-height: 44px; font-size: 16px; }
+  .main-nav-links a + a { border: 0; padding: 0; }
+  nav .logo, nav .brand { font-size: 22px; }
+  #works, .page-content { padding: 28px 5% 42px; font-size: 17px; }
+  #works h1, .page-content h1 { font-size: clamp(34px, 8vw, 48px); margin: 12px 0 20px; }
+  #works h3 { font-size: 23px; }
+  #works .videos h4 { font-size: 20px; }
+  #works .project-detail { display: inline-flex; align-items: center; min-height: 44px; font-size: 17px; }
+  .works-filter { padding: 12px; margin-block: 20px; }
+  #works .filter-row button { min-height: 44px; padding: 7px 12px; font-size: 16px; }
+  .wrap .heading { display: block; }
+  .wrap .grid > *, .wrap .gallery > *, .contact-grid > * { min-width: 0; }
+  .grid figcaption, .gallery figcaption, .contact-grid .email { overflow-wrap: anywhere; }
+  .contact-options { grid-template-rows: auto auto; }
+  .contact-grid .qr { max-width: 320px; margin-inline: auto; }
+  .document-content { font-size: 16px; }
+}

@@ -78,3 +78,22 @@ body > nav .main-nav-links a + a {
 }
 
 body > nav .logo { font-size: clamp(24px, 2.1vw, 32px); }
+
+@media (max-width: 820px) {
+  body.home { height: auto; min-height: 100svh; overflow: auto; }
+  body > nav { height: auto; min-height: 64px; flex-wrap: wrap; gap: 4px 18px; padding: 14px 5%; }
+  body > nav .main-nav-links { flex-wrap: wrap; gap: 4px 16px; }
+  body > nav .main-nav-links a { display: flex; align-items: center; min-height: 44px; font-size: 16px; }
+  body > nav .main-nav-links a + a { padding-left: 0; border: 0; }
+  .stage { height: auto; min-height: 72svh; justify-content: center; }
+  .frame, body.intro .frame { flex: none; margin: 0; overflow: hidden; clip-path: none; border-radius: 0; cursor: auto; touch-action: auto; }
+  body.intro nav { opacity: 1; }
+  .loader, .frame .atmos { display: none; }
+  .frame .wall { position: static; perspective: none !important; pointer-events: auto; }
+  .frame .ring { position: static; display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 5%; touch-action: auto; padding: 20px 5%; transform: none !important; }
+  .frame .card { position: relative; display: block !important; flex: 0 0 min(84vw, 480px); top: auto; left: auto !important; width: auto !important; height: auto; aspect-ratio: 16 / 9; opacity: 1 !important; transform: none !important; scroll-snap-align: start; }
+  .frame .card .face { transform: none; -webkit-box-reflect: none; }
+  .frame .card video { display: none; }
+  .frame .card .play { opacity: 1; transform: scale(.78); }
+  .frame .card .label { display: none; }
+}
